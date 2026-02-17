@@ -1,5 +1,0 @@
-
-provider "azurerm" {
-  # Configuration options
-}
-
